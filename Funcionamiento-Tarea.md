@@ -1,0 +1,3 @@
+En el primer código de tarea viene toda la interfaz necesaria para realizar la actividad, siendo el botón de analizar y las 5 cajas de texto, donde se deberá crear un archivo y posteriormente indicarle el texto a escribir y cuantas líneas, lo que realizará el código será contar el número de vocales y consonantes en dicho archivo.
+
+La interfaz es creada con QT Designer en donde lo único que hacemos es crear los archivos para utilizar con el código realizado en python
